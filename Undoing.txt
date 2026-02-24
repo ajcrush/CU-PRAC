@@ -1,0 +1,8 @@
+Checkout:
+Used to switch branches or restore files.
+
+Reset:
+Used to move HEAD and modify staging area and working directory.
+
+Revert:
+Used to undo commits safely by creating a new commit.
